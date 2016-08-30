@@ -7,6 +7,3 @@ This is a game mostly based on my high school life.
 The role and the plot intended in the game.
 
 Proud to use the Ren'py engine.
-
-
-<span style="background-color:#333;color:#333" title="You know too much.">Proletarians of the world, unite！</span>
